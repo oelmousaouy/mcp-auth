@@ -14,6 +14,10 @@ $response = Http::mcp()->post('/agent/gamma-agent', [
 $reply = $response->json('reply');
 ```
 
+**New here?** [docs/INTEGRATION.md](docs/INTEGRATION.md) is the detailed guide: where to put
+the call, a full worked example, how to test your own code against the host, queued jobs,
+timeouts, and a troubleshooting table.
+
 ## Install
 
 ```json
