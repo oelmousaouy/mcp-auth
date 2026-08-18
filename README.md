@@ -35,10 +35,15 @@ composer require add/mcp-auth
 
 The service provider is auto-discovered — there is nothing to register.
 
-> **Your CI needs credentials.** This is a private repository, so `composer install` fails in
-> any pipeline without a GitHub token that can read it. Set `COMPOSER_AUTH`, or run
-> `composer config --global github-oauth.github.com $TOKEN` before installing. This is the
-> most common setup failure; fix it in your pipeline before your first deploy.
+This repository is public, so nothing else is needed — `composer install` works in any
+pipeline as it stands.
+
+> **Installing from a private copy instead?** A fork or internal mirror of this package is
+> private, and `composer install` then fails in any pipeline without a GitHub token that can
+> read it. Set `COMPOSER_AUTH`, or run `composer config --global github-oauth.github.com
+> $TOKEN` before installing. Point the `repositories` entry above at that copy's URL. Nothing
+> else changes: the package name, macro and config keys stay identical, so switching between
+> the public and a private version is a one-line change in composer.json.
 
 ## Configure
 

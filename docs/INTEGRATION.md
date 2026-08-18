@@ -310,6 +310,6 @@ question instead — a prompt issue on the host, not a client one.
 | `AuthenticationException` (401) | Token unknown, revoked or expired | Ask the host team to reissue |
 | 404 on a path that should exist | Missing the host's prefix in `MCP_AUTH_URL` | It should end in `/api/services` for Velora |
 | Double slash in the URL | Leading slash on your path **and** trailing on the base | Harmless — the client trims the base |
-| `composer install` fails in CI | Private repository, no credentials | Set `COMPOSER_AUTH` in the pipeline |
+| `composer install` fails in CI | Installing from a private fork or mirror | Set `COMPOSER_AUTH` in the pipeline. Not needed for the public repository |
 | Works in tests, 401 in production | Different token per environment | Each environment needs its own issued token |
 | `Attempted request without a matching fake` | `preventStrayRequests()` with no fake | Add `Http::fake()` to that test |
