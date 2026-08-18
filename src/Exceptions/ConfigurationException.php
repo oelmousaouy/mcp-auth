@@ -38,7 +38,7 @@ final class ConfigurationException extends RuntimeException
     {
         return new self(
             "No URL configured for the \"{$name}\" connection, e.g. "
-            .'https://velora.addstaging.com/api/services'
+            .'https://your-host.example.com/api/services'
         );
     }
 }

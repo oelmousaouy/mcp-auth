@@ -24,7 +24,7 @@ timeouts, and a troubleshooting table.
 "repositories": {
     "mcp-auth": {
         "type": "vcs",
-        "url": "https://github.com/lumaOps/mcp-auth.git"
+        "url": "https://github.com/oelmousaouy/mcp-auth.git"
     }
 }
 ```
@@ -45,7 +45,7 @@ The service provider is auto-discovered — there is nothing to register.
 One host is the common case and needs two keys:
 
 ```dotenv
-MCP_AUTH_URL=https://velora.addstaging.com/api/services
+MCP_AUTH_URL=https://your-host.example.com/api/services
 MCP_AUTH_TOKEN=vlr_...
 ```
 
