@@ -14,7 +14,11 @@ $response = Http::mcp()->post('/agent/gamma-agent', [
 $reply = $response->json('reply');
 ```
 
-**New here?** [docs/INTEGRATION.md](docs/INTEGRATION.md) is the detailed guide: where to put
+**Integrating a service with an AI coding agent?** Hand it
+[docs/AGENT_SETUP.md](docs/AGENT_SETUP.md) — a step-by-step brief with a verification command
+after every step.
+
+**New here, reading it yourself?** [docs/INTEGRATION.md](docs/INTEGRATION.md) is the detailed guide: where to put
 the call, a full worked example, how to test your own code against the host, queued jobs,
 timeouts, and a troubleshooting table.
 
